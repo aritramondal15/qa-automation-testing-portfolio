@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>QA Demo Login</title>
+<style>
+body { font-family: Arial; max-width: 420px; margin: 80px auto; }
+input, button { display:block; width:100%; padding:10px; margin:10px 0; }
+#message { margin-top:15px; font-weight:bold; }
+</style>
+</head>
+<body>
+<h1>QA Demo Login</h1>
+<form id="loginForm">
+<input id="username" name="username" placeholder="Username">
+<input id="password" name="password" type="password" placeholder="Password">
+<button id="loginBtn" type="submit">Login</button>
+</form>
+<div id="message"></div>
+<script>
+document.getElementById("loginForm").addEventListener("submit", function(e) {
+    e.preventDefault();
+    const u = document.getElementById("username").value;
+    const p = document.getElementById("password").value;
+    const message = document.getElementById("message");
+    if (u === "qa_user" && p === "Password123") {
+        message.textContent = "Login successful";
+        message.style.color = "green";
+    } else {
+        message.textContent = "Invalid username or password";
+        message.style.color = "red";
+    }
+});
+</script>
+</body>
+</html>

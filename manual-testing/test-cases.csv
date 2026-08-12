@@ -1,0 +1,5 @@
+TC_ID,Requirement,Test Case,Precondition,Test Data,Expected Result,Priority,Type
+TC-001,REQ-001,Login with valid credentials,Login page open,qa_user / Password123,Login successful,High,Positive
+TC-002,REQ-001,Login with invalid password,Login page open,qa_user / WrongPassword,Invalid username or password,High,Negative
+TC-003,REQ-001,Login with invalid username,Login page open,wrong_user / Password123,Invalid username or password,High,Negative
+TC-004,REQ-001,Login with empty credentials,Login page open,Blank / Blank,Invalid username or password,Medium,Negative

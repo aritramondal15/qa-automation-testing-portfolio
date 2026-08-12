@@ -1,0 +1,3 @@
+Requirement,Description,Test Cases,Status
+REQ-001,User can authenticate using username and password,TC-001;TC-002;TC-003;TC-004,Covered
+REQ-002,User receives feedback after unsuccessful authentication,TC-002;TC-003;TC-004,Covered
